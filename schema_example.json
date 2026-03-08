@@ -1,0 +1,28 @@
+{
+    "columns": {
+        "object": {
+            "dtype": "str",
+            "nullable": false,
+            "unique": false,
+            "checks": {}
+        },
+        "confidence": {
+            "dtype": "float",
+            "nullable": false,
+            "unique": false,
+            "checks": {
+                "greater_than": 0.0,
+                "less_than_or_equal_to": 1.0
+            }
+        },
+        "timestamp": {
+            "dtype": "float",
+            "nullable": false,
+            "unique": false,
+            "checks": {}
+        }
+    },
+    "strict": true,
+    "ordered": false,
+    "coerce": false
+}
